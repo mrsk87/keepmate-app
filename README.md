@@ -1,6 +1,6 @@
 # Keepmate
 
-Plan workouts and train with others: pick a time and a route, and anyone who wants to can join.
+Platform for sports events: create a workout with its route, invite people and chat in the group. With optional personal trainers and nutritionists.
 
 Try it at [keepmate.fit](https://keepmate.fit). There is a demo that needs no account.
 
